@@ -1,0 +1,20 @@
+{
+  "name": "portfolio-clone",
+  "version": "1.0.0",
+  "description": "Clone of minhpham.design",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "jimp": "^1.6.1",
+    "puppeteer": "^25.1.0",
+    "three": "^0.184.0"
+  }
+}
